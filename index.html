@@ -35,15 +35,15 @@ p{margin:0}
 
 /* header */
 .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;padding:22px 0 18px;border-bottom:1.5px solid var(--rule)}
-.name{font-family:var(--head);font-weight:800;font-size:22px;letter-spacing:-0.02em;color:var(--ink);text-decoration:none}
+.name{font-family:var(--head);font-weight:700;font-size:22px;letter-spacing:-0.01em;color:var(--ink);text-decoration:none}
 .top nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:16px}
 .top nav a{color:var(--ink);text-decoration:none;padding:6px 0}
 .top nav a:hover{text-decoration:underline;color:var(--ink)}
 .top nav a.q{font-weight:600;color:var(--bloom)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 56px;align-items:end;padding:72px 0 64px}
-.hero h1{max-width:11.5ch;font-size:clamp(44px,7.2vw,92px);line-height:.95;letter-spacing:-0.04em;font-weight:800;font-variation-settings:"wdth" 88}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 56px;align-items:end;padding:72px 0 40px}
+.hero h1{max-width:13ch;font-size:clamp(40px,5.6vw,72px);line-height:1.06;letter-spacing:-0.02em;font-weight:700;text-wrap:balance}
 .lede{max-width:32em;font-size:19px;color:var(--soft)}
 .ctas{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer}
@@ -55,7 +55,7 @@ p{margin:0}
 /* porch pots band */
 .pots{background:var(--ink);color:#EEF2EA}
 .pots .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;padding-top:56px;padding-bottom:56px;align-items:start}
-.pots h2{font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-0.035em;font-weight:800;color:#fff}
+.pots h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-0.015em;font-weight:700;color:#fff;text-wrap:balance}
 .pots p{color:#C9D6C3;max-width:34em}
 .pots p + p{margin-top:12px}
 .pots .btn{margin-top:24px;background:var(--gold);color:var(--ink)}
@@ -64,15 +64,15 @@ p{margin:0}
 /* sections */
 .sec{padding:80px 0 0}
 .sechead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px 48px;align-items:end;margin-bottom:32px}
-.sechead h2{font-size:clamp(32px,4.2vw,52px);line-height:1;letter-spacing:-0.035em;font-weight:800;font-variation-settings:"wdth" 90}
+.sechead h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-0.015em;font-weight:700}
 .sechead p{color:var(--soft);max-width:36em}
 
 /* price list */
 .price{border-top:1.5px solid var(--rule)}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px 40px;padding:26px 0;border-bottom:1.5px solid var(--rule);align-items:baseline}
-.row h3{font-size:28px;line-height:1;letter-spacing:-0.03em}
+.row h3{font-size:26px;line-height:1.1;letter-spacing:-0.01em}
 .amt{margin-top:8px;font-family:var(--head);font-size:18px;color:var(--soft)}
-.amt b{font-size:34px;color:var(--ink);font-weight:800;letter-spacing:-0.03em}
+.amt b{font-size:32px;color:var(--ink);font-weight:700;letter-spacing:-0.01em}
 .row p{color:var(--soft);font-size:18px}
 .row .pick{display:inline-block;margin-top:10px;font-weight:600;color:var(--ink)}
 .row .pick:hover{color:var(--bloom)}
@@ -91,7 +91,7 @@ p{margin:0}
 
 /* contact */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px;padding:80px 0}
-.contact h2{font-size:clamp(32px,4.2vw,52px);line-height:1;letter-spacing:-0.035em;font-weight:800;font-variation-settings:"wdth" 90;margin-bottom:18px}
+.contact h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-0.015em;font-weight:700;margin-bottom:18px}
 .contact .intro{color:var(--soft)}
 .contact dl{margin:28px 0 0;display:grid;grid-template-columns:auto 1fr;gap:0;border-top:1.5px solid var(--rule)}
 .contact dt,.contact dd{padding:12px 0;border-bottom:1px solid var(--line)}
@@ -111,13 +111,33 @@ p{margin:0}
 #send:disabled{cursor:default}
 .status{min-height:1.4em;font-weight:600;color:var(--moss)}
 [hidden]{display:none !important}
-#thanks h3,#fallback h3{font-size:28px;line-height:1.1;font-weight:800}
+#thanks h3,#fallback h3{font-size:26px;line-height:1.15;font-weight:700}
 .btnrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .btn.sm{min-height:44px;padding:0 18px}
 
 footer{border-top:1.5px solid var(--rule);padding:28px 0 40px;font-size:15px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
 footer .name{font-size:19px}
+
+/* photos */
+.ph{margin:0}
+.ph .frame{position:relative;overflow:hidden;background:var(--sprout)}
+.ph img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.ph figcaption{margin-top:8px;font-size:13px;color:var(--soft)}
+.ph figcaption a{color:inherit}
+.heroimg{padding-bottom:64px}
+.heroimg .frame{aspect-ratio:21/8;border:1.5px solid var(--ink);overflow:hidden}
+.pots .ph{margin-top:28px}
+.pots .ph .frame{aspect-ratio:4/3;overflow:hidden}
+.pots .ph figcaption{color:#9FB09A}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.duo .frame{aspect-ratio:3/2;border:1.5px solid var(--ink);overflow:hidden}
+.duo h3{font-size:18px;margin-top:10px}
+.note-ex{font-size:14px;color:var(--soft);margin-top:4px}
+@media (max-width: 860px){
+  .heroimg .frame{aspect-ratio:4/3}
+  .duo{grid-template-columns:1fr}
+}
 
 @media (max-width: 860px){
   .hero{grid-template-columns:1fr;padding:44px 0 48px}
@@ -154,11 +174,21 @@ footer .name{font-size:19px}
 </div>
 </div>
 </section>
+<figure class="ph heroimg">
+<div class="frame"><img src="https://images.unsplash.com/photo-1715106764466-169c7c49f3d9?w=2000&q=80&auto=format&fit=crop" alt="Purple and yellow pansies planted along the front of a building"></div>
+<figcaption>Example photo by <a href="https://unsplash.com/@riya_parker?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Riya Parker</a> on <a href="https://unsplash.com/?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>. The photos on this page are examples, not Blooming Beds jobs. Our own are coming.</figcaption>
+</figure>
 </div>
 
 <section id="pots" class="pots" aria-labelledby="pots-h">
 <div class="wrap">
+<div>
 <h2 id="pots-h">Winter porch pots, booking now</h2>
+<figure class="ph">
+<div class="frame"><img src="https://images.unsplash.com/photo-1735463057181-df86d5621d7c?w=1200&q=80&auto=format&fit=crop" alt="Two outdoor pots filled with evergreen branches and red winterberry" loading="lazy"></div>
+<figcaption>Example photo by <a href="https://unsplash.com/@eugenivy_now?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Eugenia Pan&#x27;kiv</a> on <a href="https://unsplash.com/?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption>
+</figure>
+</div>
 <div>
 <p>We fill the pots and planters you already have with fresh-cut fir, pine and cedar, plus magnolia, winterberry and pinecones. They look their best through the holidays.</p>
 <p>The price depends on how many pots you have and how big they are. Tell us and we'll send a free quote.</p>
@@ -206,6 +236,20 @@ footer .name{font-size:19px}
 </article>
 </div>
 <p class="small">We plant into beds that are already mulched. We don't do mulching, lawn care or spraying.</p>
+<div class="duo">
+<figure class="ph">
+<div class="frame"><img src="https://images.unsplash.com/photo-1771379235948-debea576758d?w=1200&q=80&auto=format&fit=crop" alt="Rows of purple and white ornamental kale" loading="lazy"></div>
+<h3>Ornamental kale</h3>
+<p class="note-ex">The back row of a Full bed. Made for cold weather.</p>
+<figcaption>Example photo by <a href="https://unsplash.com/@kazz_aoki?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Kazuyuki AOKI</a> on <a href="https://unsplash.com/?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption>
+</figure>
+<figure class="ph">
+<div class="frame"><img src="https://images.unsplash.com/photo-1776694933409-72e277ddb828?w=1200&q=80&auto=format&fit=crop" alt="A bed of pink and white tulips with daffodils" loading="lazy"></div>
+<h3>Tulips and daffodils</h3>
+<p class="note-ex">Showstopper bulbs planted now come up like this in April.</p>
+<figcaption>Example photo by <a href="https://unsplash.com/@tanyabarrow?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">@tanyabarrow</a> on <a href="https://unsplash.com/?utm_source=blooming_beds&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption>
+</figure>
+</div>
 </section>
 
 <section id="how" class="sec">
@@ -277,7 +321,7 @@ footer .name{font-size:19px}
 <footer>
 <div class="wrap">
 <a class="name" href="#top">Blooming Beds</a>
-<span>Seasonal flowers and winter porch pots · Plymouth Meeting, PA</span>
+<span>Seasonal flowers and winter porch pots · Plymouth Meeting, PA · Example photos from Unsplash</span>
 <span><a href="mailto:henry.bbpa@gmail.com">henry.bbpa@gmail.com</a> · <a href="https://www.instagram.com/blooming.beds.pa/" target="_blank" rel="noopener">@blooming.beds.pa</a></span>
 </div>
 </footer>
